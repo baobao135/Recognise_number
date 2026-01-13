@@ -18,9 +18,10 @@ pip install -r requirements.txt
 ```
 
 ### How to Run
-The model is implemented in a Jupyter Notebook format. To complete the model training and execution, follow these instructions:
-    1. Launch your preferred Notebook editor (VS Code, JupyterLab, or Jupyter Notebook).
-    2. Open the main notebook file (e.g., model.ipynb).
-    3. Select the Python kernel associated with the env environment created earlier.
-    4. Execute the code cells sequentially, one by one, from the top to the bottom.
-    5. Ensure each cell finishes executing before moving to the next to maintain the data flow and logic.
+The model is implemented in a Jupyter Notebook format. To complete the model training and execution, follow these instructions:\\
+    1. Launch your preferred Notebook editor (VS Code, JupyterLab, or Jupyter Notebook).\\
+    2. Open the main notebook file (e.g., model.ipynb).\\
+    3. Select the Python kernel associated with the env environment created earlier.\\
+    4. Execute the code cells sequentially, one by one, from the top to the bottom.\\
+    5. Ensure each cell finishes executing before moving to the next to maintain the data flow and logic.\\
+
